@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chính sách quyền riêng tư – Sầu Task</title>
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <style>
+    :root {
+      --bg: #0c0c0e;
+      --surface: #151519;
+      --border: rgba(212, 175, 55, 0.28);
+      --gold: #d4af37;
+      --text: #f4f4f6;
+      --muted: #a1a1ad;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .card {
+      padding: 28px 30px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; color: var(--gold); }
+    h2 { margin: 24px 0 8px; font-size: 17px; color: var(--text); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    code {
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.12);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    a { color: var(--gold); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    hr { border: 0; border-top: 1px solid rgba(255,255,255,0.08); margin: 26px 0; }
+    .back { display: inline-block; margin-bottom: 16px; font-size: 14px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="./index.html">← Quay lại trang chủ Sầu Task</a>
+    <article class="card">
+      <h1>Chính sách quyền riêng tư (Privacy Policy)</h1>
+      <p class="meta">Cập nhật lần cuối: 26/12/2026 · Ứng dụng: <strong>Sầu Task v1.1</strong></p>
+
+      <h2>1. Tiếng Việt</h2>
+      <p><strong>Sầu Task</strong> là ứng dụng quản lý công việc cá nhân. Ứng dụng tôn trọng tuyệt đối quyền riêng tư của người dùng:</p>
+      <ul>
+        <li><strong>Dữ liệu truy cập</strong>: Khi người dùng chủ động bật đồng bộ Google Drive, ứng dụng chỉ yêu cầu quyền giới hạn <code>https://www.googleapis.com/auth/drive.file</code> cùng thông tin nhận diện cơ bản (<code>openid</code>, <code>email</code>) để hiển thị tài khoản đã kết nối.</li>
+        <li><strong>Mục đích sử dụng</strong>: Ứng dụng chỉ tạo, đọc và cập nhật duy nhất tệp <code>Sầu Task/tasks.json</code> trên chính Google Drive của người dùng nhằm đồng bộ công việc, lịch sử và lịch ghi nhớ giữa các thiết bị cá nhân.</li>
+        <li><strong>Không thu thập / không chia sẻ</strong>: Sầu Task không có máy chủ trung gian, không thu thập, không phân tích, không bán và không chia sẻ bất kỳ dữ liệu nào cho bên thứ ba.</li>
+        <li><strong>Bảo mật cục bộ</strong>: Trên Windows, mã truy cập Google và thông tin OAuth nhạy cảm được mã hóa bằng <strong>Windows DPAPI</strong> (gắn chặt với tài khoản Windows trên thiết bị đó).</li>
+        <li><strong>Thu hồi quyền bất kỳ lúc nào</strong>: Người dùng có thể bấm <em>Ngắt kết nối</em> ngay trong ứng dụng hoặc thu hồi quyền tại <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>.</li>
+      </ul>
+
+      <hr />
+
+      <h2>2. English Summary</h2>
+      <p><strong>Sầu Task</strong> is a personal task manager. When a user opts in to Google Drive sync, it requests only the non-sensitive scope <code>https://www.googleapis.com/auth/drive.file</code> (plus <code>openid</code> and <code>email</code>) to create, read, and update a single file (<code>Sầu Task/tasks.json</code>) in the user's own Google Drive.</p>
+      <ul>
+        <li>No data is transmitted to developer servers or sold/shared with third parties.</li>
+        <li>On Windows, OAuth tokens are encrypted locally via Windows DPAPI.</li>
+        <li>Use of Google user data strictly adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+        <li>Users may revoke access at any time from the app settings or via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>.</li>
+      </ul>
+
+      <h2>3. Liên hệ / Contact</h2>
+      <p>Mọi câu hỏi hoặc báo lỗi vui lòng gửi qua mục <strong>Issues</strong> của kho mã nguồn công khai (hoặc liên hệ qua thông tin hỗ trợ hiển thị trên màn hình đăng nhập OAuth của Google).</p>
+    </article>
+  </main>
+</body>
+</html>

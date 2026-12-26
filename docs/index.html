@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sầu Task – Personal Task Manager</title>
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <style>
+    :root {
+      --bg: #0c0c0e;
+      --surface: #151519;
+      --border: rgba(212, 175, 55, 0.28);
+      --gold: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.12);
+      --text: #f4f4f6;
+      --muted: #a1a1ad;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #1b1810 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 28px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .hero img {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .card {
+      margin-top: 20px;
+      padding: 24px 26px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--gold);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    code {
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.12);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    .links {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      color: var(--gold);
+      background: var(--gold-soft);
+    }
+    a.btn:hover { background: rgba(212, 175, 55, 0.22); }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .hero { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <img src="./logo.png" alt="Logo Sầu Task" />
+      <div>
+        <h1>Sầu Task v1.1</h1>
+        <p class="subtitle">Personal Task Manager</p>
+        <p style="margin:10px 0 0;color:var(--muted);">
+          Ứng dụng quản lý công việc cá nhân, lịch ghi nhớ Dương/Âm Việt Nam và nhắc nhở định kỳ dành cho Windows (Portable).
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tính năng chính</h2>
+      <ul>
+        <li><strong>Quản lý công việc &amp; Lịch sử</strong>: Phân loại rõ ràng (Cá nhân, Công ty, Học tập, Khác), lưu trữ lại việc đã hoàn thành và đã xóa để tra cứu hoặc khôi phục.</li>
+        <li><strong>Lịch ghi nhớ Dương &amp; Âm Việt Nam</strong>: Tích hợp ngày lễ Dương lịch &amp; Âm lịch, tự động đồng bộ mốc lễ và tạo công việc nhắc trước hạn.</li>
+        <li><strong>Nhắc nhở &amp; Báo thức</strong>: Hẹn giờ theo ngày, tuần, tháng, năm kèm âm báo và khung nổi mini góc màn hình trên Windows.</li>
+        <li><strong>Đồng bộ cá nhân an toàn</strong>: Dữ liệu lưu cục bộ trên thiết bị và (tùy chọn) đồng bộ thẳng vào thư mục <code>Sầu Task/tasks.json</code> trên chính Google Drive của người dùng bằng quyền giới hạn <code>drive.file</code>.</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip">Tải bản Portable Windows 64-bit (.zip)</a>
+        <a class="btn" href="./privacy.html">Chính sách quyền riêng tư (Privacy Policy)</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Sầu Task · Liên hệ thông qua mục Issues trên kho mã nguồn.
+    </footer>
+  </main>
+</body>
+</html>

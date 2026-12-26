@@ -1,0 +1,8 @@
+Sầu Task v1.1.0 Portable (Windows x64)
+Ngay build: 2026-12-26
+File: sautask.exe
+Kich thuoc: 13243904 bytes (12.63 MB)
+SHA-256: 0E84BD4D4C37BD70DE0BFB7D1D31B6EF6B0829C88D780EC8596BA2AF7F213AC3
+
+Lenh kiem tra (PowerShell):
+Get-FileHash .\sautask.exe -Algorithm SHA256
