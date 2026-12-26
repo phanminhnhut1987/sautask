@@ -1,11 +1,13 @@
-# Sầu Task v1.1.0 – Portable (Windows 64-bit)
+# Sầu Task v1.2.0 – Portable (Windows 64-bit)
 
 > **Đây là bản Portable dùng ngay — KHÔNG cần cài đặt!**
 > Chỉ cần tải file `.zip` về, giải nén và mở **`sautask.exe`** là sử dụng được ngay.
 
+![Giao diện Sầu Task](./docs/screenshot.png)
+
 ## Tải về nhanh
 
-- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.1.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
+- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.2.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
 - Hoặc bấm nút xanh **`<> Code` → `Download ZIP`** ở góc trên phải của trang này.
 
 ### Cách sử dụng (3 bước)
@@ -36,7 +38,7 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
 - **Nhắc nhở & Báo thức**: Hẹn giờ theo ngày, tuần, tháng, năm kèm âm báo, báo lại (Snooze), nhắc bù khi lỡ giờ và thông báo góc màn hình Windows.
 - **Khung nổi Mini & Lưu trước khi thoát**: Khi đóng (`×`) hoặc thu nhỏ (`_`), app thu về khung nổi *"Cần chú ý"* ở góc dưới phải. Khi chọn **Thoát hoàn toàn**, hệ thống luôn tự động lưu cục bộ (và đẩy Drive nếu đang bật), hiện popup xác nhận rồi mới đóng.
 - **Backup & Import Excel / CSV**: Xuất/nhập tệp `.xlsx` và `.csv` chuẩn tiếng Việt UTF-8 có dấu.
-- **Giao diện Sáng / Tối & Tự lưu nháp**: Hỗ trợ đổi tức thì Đen–Gold / Trắng ngà–Gold; tự lưu nháp form công việc/ghi nhớ và tự lưu dữ liệu mỗi 5 phút.
+- **Giao diện Sáng / Tối & Tự lưu thông minh 2 tầng**: Hỗ trợ đổi tức thì Đen–Gold / Trắng ngà–Gold; tự lưu nháp form công việc/ghi nhớ. Mọi thao tác thêm/sửa/xóa/khôi phục đều **tự lưu cục bộ sau ~0.8 giây** và **tự đồng bộ Google Drive sau ~4 giây yên lặng** (bỏ chu kỳ chờ 5 phút cũ).
 
 ---
 
@@ -56,10 +58,13 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
 2. **Thư mục tùy ý**: Chọn bất kỳ thư mục nào trên ổ cứng, OneDrive hoặc Google Drive for Desktop.
 3. **Google Drive (API OAuth)**: Đồng bộ trực tiếp tệp `Sầu Task/tasks.json` qua Google Drive API v3 (quyền giới hạn `drive.file`) để dùng chung giữa nhiều máy tính Windows và ứng dụng Android về sau.
 
-### Cơ chế chống ghi đè mất dữ liệu
+### Cơ chế chống ghi đè & tự động lưu 2 tầng (Hybrid)
+- **Tự lưu & đồng bộ thông minh (Windows & Android)**:
+  - **Tầng 1 — Lưu cục bộ (`~0.8 giây`)**: Mọi thao tác thêm/sửa/xóa/hoàn thành/khôi phục công việc hoặc ghi nhớ đều tự ghi nguyên tử xuống `tasks.json` sau 0.8 giây (xóa vĩnh viễn được đẩy ngay lập tức).
+  - **Tầng 2 — Đồng bộ Google Drive (`~4 giây yên lặng`)**: Khi bật Google Drive, ứng dụng gộp các thao tác liên tiếp rồi tự tải bản mới nhất → gộp thông minh → đẩy lên sau 4 giây không có thay đổi mới (không còn chờ chu kỳ cố định 5 phút).
+  - **Khi mất mạng / token hết hạn**: Tự chuyển sang lưu cục bộ an toàn (hiện cảnh báo vàng hổ phách ở thanh bên và popup khi thoát), **chỉ tự thử lại khi có mạng trở lại** (hoặc kiểm tra lại mỗi 60 giây khi còn thay đổi offline chưa đẩy). Không bao giờ làm mất dữ liệu đang soạn.
 - **Kết nối máy mới lần đầu**: App luôn đọc `Sầu Task/tasks.json` trên Drive trước và hiện 3 lựa chọn với mặc định an toàn: **`Dùng file trên Drive (Mặc định)`** / **`Gộp 2 bên theo mới nhất`** / **`Ghi đè lên Drive`**.
-- **Sử dụng hàng ngày**: Luôn lưu cục bộ trước, sau đó mới tải bản trên Drive về → gộp thông minh (`updatedAt` *Last-Write-Wins*, giữ cờ xóa mềm `isDeleted`, gộp `generatedOccurrences` tránh sinh trùng việc từ Lịch ghi nhớ) → rồi mới đẩy ngược lên.
-- **Khi mất mạng / token hết hạn**: Tự chuyển sang lưu cục bộ an toàn (hiện cảnh báo vàng hổ phách ở thanh bên và popup khi thoát), không bao giờ làm mất dữ liệu đang soạn.
+- **Quy tắc gộp hàng ngày**: `updatedAt` *Last-Write-Wins*, giữ cờ xóa mềm `isDeleted`, giữ dấu xóa vĩnh viễn ẩn danh `purgedTasks` (tránh task đã xóa vĩnh viễn bị sống lại), và gộp `generatedOccurrences` tránh sinh trùng việc từ Lịch ghi nhớ.
 
 ---
 
