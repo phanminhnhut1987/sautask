@@ -1,4 +1,4 @@
-# Sầu Task v1.2.0 – Portable (Windows 64-bit)
+# Sầu Task v1.3.0 – Portable (Windows 64-bit)
 
 > **Đây là bản Portable dùng ngay — KHÔNG cần cài đặt!**
 > Chỉ cần tải file `.zip` về, giải nén và mở **`sautask.exe`** là sử dụng được ngay.
@@ -7,7 +7,7 @@
 
 ## Tải về nhanh
 
-- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.2.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
+- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.3.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
 - Hoặc bấm nút xanh **`<> Code` → `Download ZIP`** ở góc trên phải của trang này.
 
 ### Cách sử dụng (3 bước)
@@ -29,15 +29,21 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
 ## Tính năng chính
 
 - **Dashboard tổng quan**: 4 thẻ thống kê, biểu đồ `%` hoàn thành, thanh tiến độ theo 4 nhóm (*Cá nhân*, *Công ty*, *Học tập*, *Khác*) và danh sách *Cần chú ý*. Bấm trực tiếp vào từng công việc để mở đúng thẻ trong phân loại.
-- **Quản lý công việc (CRUD) & Tìm kiếm/Lọc**: Tìm kiếm hỗ trợ tiếng Việt không dấu, lọc kết hợp theo trạng thái, ưu tiên, thời hạn, loại lịch (Dương/Âm), kèm 5 kiểu sắp xếp.
-- **Lịch sử lưu trữ**: Công việc đã hoàn thành hoặc đã xóa vẫn được lưu trữ an toàn trong `tasks.json` (xóa mềm) để tra cứu, khôi phục hoặc xóa vĩnh viễn khi cần.
+- **Quản lý công việc (CRUD) & Tìm kiếm/Lọc**: Tìm kiếm hỗ trợ tiếng Việt không dấu, lọc kết hợp theo trạng thái, ưu tiên, thời hạn, loại lịch (Dương/Âm), kèm 5 kiểu sắp xếp. Công việc đã hoàn thành vẫn nằm trong `Công việc`.
+- **Sổ theo dõi (4 chế độ tổng quát)**:
+  - **Trừ dần / Số kỳ**: Theo dõi số kỳ/lượt đã dùng, còn lại và giá trị còn lại; bấm **`- 1`** có popup xác nhận kèm `Hoàn tác`.
+  - **Chu kỳ định kỳ**: Tính hạn tiếp theo từ ngày thực hiện gần nhất, tùy chọn **`Tự gia hạn khi qua mốc`** (bật mặc định) và tự đẩy nhắc việc vào `Công việc`.
+  - **Chỉ số & Nhật ký**: Ghi nhận số đo theo từng mốc thời gian, tự hiển thị rõ **`Mới nhất`** và **`So với lần trước`**.
+  - **Dòng tiền / Lãi & Gốc**: Nhập tối giản 5 trường (tiền gốc, lãi suất, ngày vào, kỳ hạn, chu kỳ nhận lãi), tính chính xác từng kỳ **không làm tròn**, thanh tiến độ chia từng kỳ kèm khóa xác nhận tuần tự 3 màu (**Vàng** = Đã nhận, **Đỏ** = Kỳ tới, **Xám mờ** = Chờ kỳ trước).
+  - Tất cả thẻ và dòng nhật ký đã ghi nhận đều hỗ trợ cặp nút **`[Sửa] [Xóa]`** đồng nhất trên cả Windows & Android (thanh menu dưới cùng Android gồm: *Hôm nay*, *Việc*, *Lịch*, *Theo dõi*, *Cài đặt*).
+- **Lịch sử lưu trữ (chỉ việc đã xóa)**: Chỉ những công việc bạn chủ động chọn **Xóa** mới được lưu trữ an toàn trong `tasks.json` để xem lại, **Khôi phục** hoặc **Xóa vĩnh viễn** *(Android truy cập qua `Cài đặt → Lịch sử công việc`)*.
 - **Lịch ghi nhớ Dương & Âm Việt Nam**:
   - Hiển thị song song Lịch Dương & Lịch Âm (Lịch Âm là tùy chọn bật/tắt trong toàn app).
   - Tích hợp sẵn ngày lễ Dương lịch & Âm lịch Việt Nam, tự động cập nhật nguồn lễ online mỗi lần mở app.
   - Tạo ghi nhớ lặp hàng ngày/tuần/tháng/năm và tự sinh công việc nhắc trước hạn.
 - **Nhắc nhở & Báo thức**: Hẹn giờ theo ngày, tuần, tháng, năm kèm âm báo, báo lại (Snooze), nhắc bù khi lỡ giờ và thông báo góc màn hình Windows.
 - **Khung nổi Mini & Lưu trước khi thoát**: Khi đóng (`×`) hoặc thu nhỏ (`_`), app thu về khung nổi *"Cần chú ý"* ở góc dưới phải. Khi chọn **Thoát hoàn toàn**, hệ thống luôn tự động lưu cục bộ (và đẩy Drive nếu đang bật), hiện popup xác nhận rồi mới đóng.
-- **Backup & Import Excel / CSV**: Xuất/nhập tệp `.xlsx` và `.csv` chuẩn tiếng Việt UTF-8 có dấu.
+- **Backup & Import Excel / CSV** *(trong **`Cài đặt → Lưu trữ`**)*: Xuất/nhập tệp `.xlsx` và `.csv` chuẩn tiếng Việt UTF-8 có dấu (tự kèm các sheet *Lịch ghi nhớ*, *Sổ theo dõi*, *Nhật ký theo dõi*, *Chi tiết dòng tiền* khi có dữ liệu).
 - **Giao diện Sáng / Tối & Tự lưu thông minh 2 tầng**: Hỗ trợ đổi tức thì Đen–Gold / Trắng ngà–Gold; tự lưu nháp form công việc/ghi nhớ. Mọi thao tác thêm/sửa/xóa/khôi phục đều **tự lưu cục bộ sau ~0.8 giây** và **tự đồng bộ Google Drive sau ~4 giây yên lặng** (bỏ chu kỳ chờ 5 phút cũ).
 
 ---
