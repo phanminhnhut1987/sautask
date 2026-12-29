@@ -1,4 +1,4 @@
-# Sầu Task v1.3.0 – Portable (Windows 64-bit)
+# Sầu Task v1.4.0 – Portable (Windows 64-bit)
 
 > **Đây là bản Portable dùng ngay — KHÔNG cần cài đặt!**
 > Chỉ cần tải file `.zip` về, giải nén và mở **`sautask.exe`** là sử dụng được ngay.
@@ -7,8 +7,20 @@
 
 ## Tải về nhanh
 
-- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.3.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
+- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.4.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
 - Hoặc bấm nút xanh **`<> Code` → `Download ZIP`** ở góc trên phải của trang này.
+
+### Điểm mới trong v1.4.0
+- **Giao diện Windows mới** đồng nhất phong cách đơn giản, hiện đại giống bản Android (Obsidian–Gold / Ivory–Gold), **Lịch mở rộng toàn chiều ngang** và tìm kiếm kính lúp hợp nhất trên Header.
+- **Tùy chọn khởi động Windows**: chọn mở *Khung nhỏ Mini*, *Thu về khay*, hoặc *Mở cửa sổ đầy đủ* ngay trong `Cài đặt → Ứng dụng Windows`.
+- **Thứ tự điều hướng mới** (Windows & Android): `Hôm nay → Công việc → Theo dõi → Lịch → Cài đặt`.
+- **Lịch ghi nhớ gọn gàng**: bỏ 2 nút lọc `Lễ Dương` / `Lễ Âm`, mặc định hiển thị cả hai loại ngày lễ Việt Nam.
+- **Sổ theo dõi & Dòng tiền**:
+  - Hiện gợi ý số tiền có dấu chấm phân tách (`100.000 vnđ`) bên dưới mọi ô nhập tiền.
+  - Đổi nhãn `Ngày vô` / `Ngày vào` → **`Bắt đầu`**, định dạng ngày kỳ `dd/mm/yy`.
+  - Khóa nút **`Xác nhận`** kỳ chưa đến ngày nhận thực tế (`dueDate > hôm nay`) để tránh bấm nhầm.
+  - Sửa lỗi trắng màn hình khi mở **`Nhật ký`** trên thẻ Dòng tiền.
+- **Chọn ngày đồng bộ Lịch Dương** căn giữa đều trên mọi ô chọn trong Sổ theo dõi.
 
 ### Cách sử dụng (3 bước)
 1. **Tải về** file `.zip` từ đường dẫn trên.
@@ -34,8 +46,8 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
   - **Trừ dần / Số kỳ**: Theo dõi số kỳ/lượt đã dùng, còn lại và giá trị còn lại; bấm **`- 1`** có popup xác nhận kèm `Hoàn tác`.
   - **Chu kỳ định kỳ**: Tính hạn tiếp theo từ ngày thực hiện gần nhất, tùy chọn **`Tự gia hạn khi qua mốc`** (bật mặc định) và tự đẩy nhắc việc vào `Công việc`.
   - **Chỉ số & Nhật ký**: Ghi nhận số đo theo từng mốc thời gian, tự hiển thị rõ **`Mới nhất`** và **`So với lần trước`**.
-  - **Dòng tiền / Lãi & Gốc**: Nhập tối giản 5 trường (tiền gốc, lãi suất, ngày vào, kỳ hạn, chu kỳ nhận lãi), tính chính xác từng kỳ **không làm tròn**, thanh tiến độ chia từng kỳ kèm khóa xác nhận tuần tự 3 màu (**Vàng** = Đã nhận, **Đỏ** = Kỳ tới, **Xám mờ** = Chờ kỳ trước).
-  - Tất cả thẻ và dòng nhật ký đã ghi nhận đều hỗ trợ cặp nút **`[Sửa] [Xóa]`** đồng nhất trên cả Windows & Android (thanh menu dưới cùng Android gồm: *Hôm nay*, *Việc*, *Lịch*, *Theo dõi*, *Cài đặt*).
+  - **Dòng tiền / Lãi & Gốc**: Nhập tối giản 5 trường (tiền gốc, lãi suất, ngày bắt đầu, kỳ hạn, chu kỳ nhận lãi), tính chính xác từng kỳ **không làm tròn**, thanh tiến độ chia từng kỳ kèm khóa xác nhận tuần tự & theo ngày đến hạn (**Vàng** = Đã nhận, **Đỏ** = Kỳ đến hạn có thể xác nhận, **Viền vàng mờ** = Kỳ tới chưa đến ngày nhận, **Xám mờ** = Chờ kỳ trước).
+  - Tất cả thẻ và dòng nhật ký đã ghi nhận đều hỗ trợ cặp nút **`[Sửa] [Xóa]`** đồng nhất trên cả Windows & Android (thanh menu dưới cùng Android gồm: *Hôm nay*, *Việc*, *Theo dõi*, *Lịch*, *Cài đặt*).
 - **Lịch sử lưu trữ (chỉ việc đã xóa)**: Chỉ những công việc bạn chủ động chọn **Xóa** mới được lưu trữ an toàn trong `tasks.json` để xem lại, **Khôi phục** hoặc **Xóa vĩnh viễn** *(Android truy cập qua `Cài đặt → Lịch sử công việc`)*.
 - **Lịch ghi nhớ Dương & Âm Việt Nam**:
   - Hiển thị song song Lịch Dương & Lịch Âm (Lịch Âm là tùy chọn bật/tắt trong toàn app).
