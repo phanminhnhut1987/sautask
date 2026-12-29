@@ -40,21 +40,21 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
 
 ## Tính năng chính
 
-- **Dashboard tổng quan**: 4 thẻ thống kê, biểu đồ `%` hoàn thành, thanh tiến độ theo 4 nhóm (*Cá nhân*, *Công ty*, *Học tập*, *Khác*) và danh sách *Cần chú ý*. Bấm trực tiếp vào từng công việc để mở đúng thẻ trong phân loại.
-- **Quản lý công việc (CRUD) & Tìm kiếm/Lọc**: Tìm kiếm hỗ trợ tiếng Việt không dấu, lọc kết hợp theo trạng thái, ưu tiên, thời hạn, loại lịch (Dương/Âm), kèm 5 kiểu sắp xếp. Công việc đã hoàn thành vẫn nằm trong `Công việc`.
+- **Hôm nay (Tổng quan)**: 4 thẻ thống kê, biểu đồ `%` hoàn thành, thanh tiến độ theo 4 nhóm (*Cá nhân*, *Công ty*, *Học tập*, *Khác*) và danh sách *Cần làm ngay* / *Sắp tới 7 ngày*. Bấm trực tiếp vào từng công việc để mở chỉnh sửa nhanh.
+- **Quản lý công việc (CRUD) & Tìm kiếm trên Header**: Bấm nút kính lúp **`🔍`** trên thanh tiêu đề để tìm kiếm tức thì (hỗ trợ tiếng Việt không dấu). Công việc đã hoàn thành vẫn nằm trong `Công việc` theo từng nhóm thời hạn.
 - **Sổ theo dõi (4 chế độ tổng quát)**:
   - **Trừ dần / Số kỳ**: Theo dõi số kỳ/lượt đã dùng, còn lại và giá trị còn lại; bấm **`- 1`** có popup xác nhận kèm `Hoàn tác`.
   - **Chu kỳ định kỳ**: Tính hạn tiếp theo từ ngày thực hiện gần nhất, tùy chọn **`Tự gia hạn khi qua mốc`** (bật mặc định) và tự đẩy nhắc việc vào `Công việc`.
   - **Chỉ số & Nhật ký**: Ghi nhận số đo theo từng mốc thời gian, tự hiển thị rõ **`Mới nhất`** và **`So với lần trước`**.
   - **Dòng tiền / Lãi & Gốc**: Nhập tối giản 5 trường (tiền gốc, lãi suất, ngày bắt đầu, kỳ hạn, chu kỳ nhận lãi), tính chính xác từng kỳ **không làm tròn**, thanh tiến độ chia từng kỳ kèm khóa xác nhận tuần tự & theo ngày đến hạn (**Vàng** = Đã nhận, **Đỏ** = Kỳ đến hạn có thể xác nhận, **Viền vàng mờ** = Kỳ tới chưa đến ngày nhận, **Xám mờ** = Chờ kỳ trước).
   - Tất cả thẻ và dòng nhật ký đã ghi nhận đều hỗ trợ cặp nút **`[Sửa] [Xóa]`** đồng nhất trên cả Windows & Android (thanh menu dưới cùng Android gồm: *Hôm nay*, *Việc*, *Theo dõi*, *Lịch*, *Cài đặt*).
-- **Lịch sử lưu trữ (chỉ việc đã xóa)**: Chỉ những công việc bạn chủ động chọn **Xóa** mới được lưu trữ an toàn trong `tasks.json` để xem lại, **Khôi phục** hoặc **Xóa vĩnh viễn** *(Android truy cập qua `Cài đặt → Lịch sử công việc`)*.
+- **Lịch sử lưu trữ (chỉ việc đã xóa)**: Chỉ những công việc bạn chủ động chọn **Xóa** mới được lưu trữ an toàn trong `tasks.json` để xem lại, **Khôi phục** hoặc **Xóa vĩnh viễn** *(truy cập qua `Cài đặt → Lịch sử công việc` trên cả Windows & Android)*.
 - **Lịch ghi nhớ Dương & Âm Việt Nam**:
-  - Hiển thị song song Lịch Dương & Lịch Âm (Lịch Âm là tùy chọn bật/tắt trong toàn app).
-  - Tích hợp sẵn ngày lễ Dương lịch & Âm lịch Việt Nam, tự động cập nhật nguồn lễ online mỗi lần mở app.
+  - Hiển thị song song Lịch Dương & Lịch Âm (Lịch Âm là tùy chọn bật/tắt trong toàn app); trên Windows mở rộng toàn chiều ngang với ô lịch lớn dễ quan sát.
+  - Tích hợp sẵn **cả ngày lễ Dương lịch & Âm lịch Việt Nam**, tự động cập nhật nguồn lễ online mỗi lần mở app (nút `Cập nhật lễ`).
   - Tạo ghi nhớ lặp hàng ngày/tuần/tháng/năm và tự sinh công việc nhắc trước hạn.
 - **Nhắc nhở & Báo thức**: Hẹn giờ theo ngày, tuần, tháng, năm kèm âm báo, báo lại (Snooze), nhắc bù khi lỡ giờ và thông báo góc màn hình Windows.
-- **Khung nổi Mini & Lưu trước khi thoát**: Khi đóng (`×`) hoặc thu nhỏ (`_`), app thu về khung nổi *"Cần chú ý"* ở góc dưới phải. Khi chọn **Thoát hoàn toàn**, hệ thống luôn tự động lưu cục bộ (và đẩy Drive nếu đang bật), hiện popup xác nhận rồi mới đóng.
+- **Khung nổi Mini & Khởi động cùng Windows**: Khi đóng (`×`) hoặc thu nhỏ (`_`), app thu về khung nổi *"Cần chú ý"* ở góc dưới phải. Trong **`Cài đặt → Ứng dụng Windows`**, bạn có thể bật *Khởi động cùng Windows* và chọn mở dưới dạng *Khung nổi Mini*, *Khay hệ thống* hoặc *Cửa sổ đầy đủ*. Khi chọn **Thoát hoàn toàn**, hệ thống luôn tự động lưu cục bộ (và đẩy Drive nếu đang bật), hiện popup xác nhận rồi mới đóng.
 - **Backup & Import Excel / CSV** *(trong **`Cài đặt → Lưu trữ`**)*: Xuất/nhập tệp `.xlsx` và `.csv` chuẩn tiếng Việt UTF-8 có dấu (tự kèm các sheet *Lịch ghi nhớ*, *Sổ theo dõi*, *Nhật ký theo dõi*, *Chi tiết dòng tiền* khi có dữ liệu).
 - **Giao diện Sáng / Tối & Tự lưu thông minh 2 tầng**: Hỗ trợ đổi tức thì Đen–Gold / Trắng ngà–Gold; tự lưu nháp form công việc/ghi nhớ. Mọi thao tác thêm/sửa/xóa/khôi phục đều **tự lưu cục bộ sau ~0.8 giây** và **tự đồng bộ Google Drive sau ~4 giây yên lặng** (bỏ chu kỳ chờ 5 phút cũ).
 
@@ -62,9 +62,9 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
 
 ## Nơi lưu dữ liệu cục bộ (Windows)
 
-Ứng dụng **không** tự ghi vào Startup Registry khi mở lần đầu (bạn có thể tự bật *Khởi động cùng Windows* trong **Cài đặt → Lưu trữ** nếu muốn dùng trên máy cố định):
+Ứng dụng **không** cần quyền Administrator và **không** tự ghi vào Startup Registry khi mở lần đầu (bạn có thể tự bật *Khởi động cùng Windows* trong **Cài đặt → Ứng dụng Windows** nếu muốn dùng trên máy cố định):
 
-- **Dữ liệu chính** (Công việc, Lịch sử & Lịch ghi nhớ): `%APPDATA%\com.sautask.personal\tasks.json` *(kèm bản sao dự phòng `tasks.backup.json`)*
+- **Dữ liệu chính** (Công việc, Lịch sử, Lịch ghi nhớ & Sổ theo dõi): `%APPDATA%\com.sautask.personal\tasks.json` *(kèm bản sao dự phòng `tasks.backup.json`)*
 - **Cài đặt riêng từng máy** (giao diện, âm thanh, chế độ lưu trữ): `%APPDATA%\com.sautask.personal\settings.json`
 - **Token Google Drive** *(nếu sử dụng)*: `%APPDATA%\com.sautask.personal\gdrive.token.dpapi` *(được mã hóa bằng **Windows DPAPI**, chỉ giải mã được trên đúng tài khoản Windows và đúng máy đã đăng nhập)*
 
