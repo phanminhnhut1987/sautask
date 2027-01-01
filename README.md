@@ -9,7 +9,7 @@
 ![Giao diện Sầu Task Windows](./docs/screenshot.png)
 
 ### Android Mobile
-*(Đang chờ ảnh chụp Android sạch không chứa dữ liệu cá nhân — gửi ảnh để chèn vào `./docs/screenshot-android.png`.)*
+<img src="./docs/screenshot-android.jpg" alt="Giao diện Sầu Task Android" width="320" />
 
 ---
 
