@@ -1,4 +1,4 @@
-# Sầu Task v1.4.0 – Portable (Windows 64-bit)
+# Sầu Task v1.5.0 – Portable (Windows 64-bit)
 
 > **Đây là bản Portable dùng ngay — KHÔNG cần cài đặt!**
 > Chỉ cần tải file `.zip` về, giải nén và mở **`sautask.exe`** là sử dụng được ngay.
@@ -7,8 +7,14 @@
 
 ## Tải về nhanh
 
-- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.4.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
+- **Tải trực tiếp bản Portable (.zip):** [Tải Sầu Task v1.5.0 Portable (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
 - Hoặc bấm nút xanh **`<> Code` → `Download ZIP`** ở góc trên phải của trang này.
+
+### Điểm mới trong v1.5.0
+- **Kéo thả thay đổi vị trí cho mọi danh sách (Windows & Android)**: hỗ trợ kéo thả qua tay nắm **`⋮⋮`** (và phím mũi tên trên Desktop) cho **Công việc** (trong từng nhóm hoặc chế độ **`Thứ tự tùy chỉnh`**), **Hôm nay**, **Lịch ghi nhớ** (*Tất cả ghi nhớ*), và **Sổ theo dõi** (cả 4 tab, hỗ trợ lưới 2 cột); tự đồng bộ `sortOrder` qua Google Drive.
+- **Tách thẻ giao diện riêng & nút icon `Sửa` đồng bộ**: mỗi mục hiển thị thành một thẻ bo tròn độc lập giống **Sổ theo dõi**, bỏ chữ `Sửa` để đồng bộ cặp nút icon vuông `[Sửa] [Xóa]`.
+- **Ẩn số tiền thông minh (`******`)**: mặc định che số tiền độ dài cố định trên `Dòng tiền`, các khoản tiền `Trừ dần`/`Định kỳ`, và tự nhận diện đơn vị tiền tệ trên `Chỉ số` (*vnđ, đ, đồng, USD, triệu, tỷ...*; không che `km`, `lần`). Bấm trực tiếp vào `******` để xem/ẩn riêng từng mục (tự ẩn sau **30 giây**), có nút **`Đang ẩn tiền` / `Đang hiện tiền`** toàn cục, tự ẩn khi rời tab / ẩn app / khóa app, và công tắc tùy chọn trong **Cài đặt** & từng mục.
+- **Hợp nhất `Lịch sử lưu trữ`**: lưu trữ cả **Công việc**, **Sổ theo dõi (gồm `Dòng tiền`)** và **Lịch ghi nhớ** đã xóa để **Khôi phục** hoặc **Xóa vĩnh viễn** an toàn (kèm 1 thanh lọc ngang duy nhất **`Tất cả · Công việc · Theo dõi · Ghi nhớ`**).
 
 ### Điểm mới trong v1.4.0
 - **Giao diện Windows mới** đồng nhất phong cách đơn giản, hiện đại giống bản Android (Obsidian–Gold / Ivory–Gold), **Lịch mở rộng toàn chiều ngang** và tìm kiếm kính lúp hợp nhất trên Header.
@@ -34,7 +40,7 @@
 ```powershell
 Get-FileHash .\sautask.exe -Algorithm SHA256
 ```
-Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
+Mã chuẩn nằm trong file `SHA256.txt` đi kèm (`5FE2051B17ED2F6F6BFA68FD140C1B1E45DFCEAC39B0423E3FD39851C0812D60` · `13,283,840 bytes`).
 
 ---
 
@@ -48,7 +54,7 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
   - **Chỉ số & Nhật ký**: Ghi nhận số đo theo từng mốc thời gian, tự hiển thị rõ **`Mới nhất`** và **`So với lần trước`**.
   - **Dòng tiền / Lãi & Gốc**: Nhập tối giản 5 trường (tiền gốc, lãi suất, ngày bắt đầu, kỳ hạn, chu kỳ nhận lãi), tính chính xác từng kỳ **không làm tròn**, thanh tiến độ chia từng kỳ kèm khóa xác nhận tuần tự & theo ngày đến hạn (**Vàng** = Đã nhận, **Đỏ** = Kỳ đến hạn có thể xác nhận, **Viền vàng mờ** = Kỳ tới chưa đến ngày nhận, **Xám mờ** = Chờ kỳ trước).
   - Tất cả thẻ và dòng nhật ký đã ghi nhận đều hỗ trợ cặp nút **`[Sửa] [Xóa]`** đồng nhất trên cả Windows & Android (thanh menu dưới cùng Android gồm: *Hôm nay*, *Việc*, *Theo dõi*, *Lịch*, *Cài đặt*).
-- **Lịch sử lưu trữ (chỉ việc đã xóa)**: Chỉ những công việc bạn chủ động chọn **Xóa** mới được lưu trữ an toàn trong `tasks.json` để xem lại, **Khôi phục** hoặc **Xóa vĩnh viễn** *(truy cập qua `Cài đặt → Lịch sử công việc` trên cả Windows & Android)*.
+- **Lịch sử lưu trữ (Công việc, Sổ theo dõi & Ghi nhớ đã xóa)**: Mọi mục bạn chủ động chọn **Xóa** đều được lưu trữ an toàn trong `tasks.json` để xem lại, **Khôi phục** hoặc **Xóa vĩnh viễn** *(truy cập qua `Cài đặt → Lịch sử lưu trữ` trên cả Windows & Android; có tombstone `purgedTasks`, `purgedTrackers`, `purgedMemos` chống hồi sinh khi đồng bộ Drive)*.
 - **Lịch ghi nhớ Dương & Âm Việt Nam**:
   - Hiển thị song song Lịch Dương & Lịch Âm (Lịch Âm là tùy chọn bật/tắt trong toàn app); trên Windows mở rộng toàn chiều ngang với ô lịch lớn dễ quan sát.
   - Tích hợp sẵn **cả ngày lễ Dương lịch & Âm lịch Việt Nam**, tự động cập nhật nguồn lễ online mỗi lần mở app (nút `Cập nhật lễ`).
@@ -82,7 +88,7 @@ Mã chuẩn nằm trong file `SHA256.txt` đi kèm.
   - **Tầng 2 — Đồng bộ Google Drive (`~4 giây yên lặng`)**: Khi bật Google Drive, ứng dụng gộp các thao tác liên tiếp rồi tự tải bản mới nhất → gộp thông minh → đẩy lên sau 4 giây không có thay đổi mới (không còn chờ chu kỳ cố định 5 phút).
   - **Khi mất mạng / token hết hạn**: Tự chuyển sang lưu cục bộ an toàn (hiện cảnh báo vàng hổ phách ở thanh bên và popup khi thoát), **chỉ tự thử lại khi có mạng trở lại** (hoặc kiểm tra lại mỗi 60 giây khi còn thay đổi offline chưa đẩy). Không bao giờ làm mất dữ liệu đang soạn.
 - **Kết nối máy mới lần đầu**: App luôn đọc `Sầu Task/tasks.json` trên Drive trước và hiện 3 lựa chọn với mặc định an toàn: **`Dùng file trên Drive (Mặc định)`** / **`Gộp 2 bên theo mới nhất`** / **`Ghi đè lên Drive`**.
-- **Quy tắc gộp hàng ngày**: `updatedAt` *Last-Write-Wins*, giữ cờ xóa mềm `isDeleted`, giữ dấu xóa vĩnh viễn ẩn danh `purgedTasks` (tránh task đã xóa vĩnh viễn bị sống lại), và gộp `generatedOccurrences` tránh sinh trùng việc từ Lịch ghi nhớ.
+- **Quy tắc gộp hàng ngày**: `updatedAt` *Last-Write-Wins*, giữ cờ xóa mềm `isDeleted`, giữ dấu xóa vĩnh viễn ẩn danh (`purgedTasks`, `purgedTrackers`, `purgedMemos`), giữ `sortOrder`/`maskValue`, và gộp `generatedOccurrences` tránh sinh trùng việc từ Lịch ghi nhớ.
 
 ---
 
