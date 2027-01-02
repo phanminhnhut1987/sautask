@@ -1,7 +1,7 @@
-# Sầu Task v1.6.0 – Windows Portable & Android APK
+# Sầu Task v1.6.1 – Windows Portable & Android APK
 
 > **Dùng ngay — KHÔNG cần cài đặt trên Windows!**
-> Giải nén và mở **`sautask.exe`** (Windows 10/11 64-bit), hoặc cài trực tiếp **`SauTask-v1.6.0-Android.apk`** (Android `arm64-v8a`).
+> Giải nén và mở **`sautask.exe`** (Windows 10/11 64-bit), hoặc cài trực tiếp **`SauTask-v1.6.1-Android.apk`** (Android `arm64-v8a`).
 
 ## Giao diện ứng dụng
 
@@ -15,18 +15,18 @@
 
 ## Tải về & Kiểm tra toàn vẹn (`SHA-256`)
 
-- **Tải trọn bộ phát hành (.zip):** [Tải Sầu Task v1.6.0 (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
+- **Tải trọn bộ phát hành (.zip):** [Tải Sầu Task v1.6.1 (.zip)](https://github.com/phanminhnhut1987/sautask/archive/refs/heads/main.zip)
 - Hoặc bấm nút xanh **`<> Code` → `Download ZIP`** ở góc trên phải của trang này.
 
 | Nền tảng | Tệp | Dung lượng | SHA-256 |
 | --- | --- | --- | --- |
-| **Windows 64-bit (Portable)** | `sautask.exe` · `SHA256.txt` | `13,298,688 bytes` | `FCE8BE7E2E3F14C13DE72766044EF9B294F8B7DC049BCA8830AC94FC6D28F3B4` |
-| **Android (`arm64-v8a`)** | `SauTask-v1.6.0-Android.apk` · `SauTask-v1.6.0-Android-SHA256.txt` | `16,323,093 bytes` | `CBC7529064A349F62E74E0BB1D6DA0A53EED7D45DE9D18BAFB785956E455320A` |
+| **Windows 64-bit (Portable)** | `sautask.exe` · `SHA256.txt` | `13,302,784 bytes` | `F0C3244552B12A3F883C9BAC2DD12C91DD9E914B3F0D953C7EE3CCDAE5F40788` |
+| **Android (`arm64-v8a`)** | `SauTask-v1.6.1-Android.apk` · `SauTask-v1.6.1-Android-SHA256.txt` | `16,327,369 bytes` | `F5CA526DE9AE68EB340C51AECA01A4CE4E26DE6529112DA1BF037BD99D620E5F` |
 
 Kiểm tra `SHA-256` trên PowerShell:
 ```powershell
 Get-FileHash .\sautask.exe -Algorithm SHA256
-Get-FileHash .\SauTask-v1.6.0-Android.apk -Algorithm SHA256
+Get-FileHash .\SauTask-v1.6.1-Android.apk -Algorithm SHA256
 ```
 
 *(Lần đầu mở `sautask.exe` trên Windows, nếu SmartScreen hiện cảnh báo "Windows protected your PC", bấm **More info → Run anyway**.)*
@@ -35,8 +35,9 @@ Get-FileHash .\SauTask-v1.6.0-Android.apk -Algorithm SHA256
 
 ## Tính năng chính
 
+- **Header lời chào cá nhân hóa theo buổi (Windows & Android)**: Trên mọi tab chính, thanh trên cùng hiển thị lời chào tối giản 1 dòng (*Chào buổi sáng / trưa / chiều / tối*) kèm icon theo buổi chuyển động nhẹ, hào quang nền dịu và tên hiển thị ánh vàng kim (cài đặt cục bộ tại **`Cài đặt → Tên hiển thị`**, hoặc bấm trực tiếp vào lời chào trên Windows để sửa nhanh; Android giữ thêm dòng ngày Dương/Âm gọn bên dưới; trang con `Lịch sử lưu trữ` giữ nút Quay lại). Đường kẻ ngang giữa **Sidebar** và **Header** được khóa cùng độ cao, liền mạch chạm sát viền.
 - **Hôm nay (Tổng quan)**: 4 thẻ thống kê, biểu đồ `%` hoàn thành, thanh tiến độ theo 4 nhóm (*Cá nhân*, *Công ty*, *Học tập*, *Khác*), ghi nhớ trong ngày và danh sách *Cần làm ngay* / *Sắp tới 7 ngày*. Bấm trực tiếp vào từng công việc để mở đúng thẻ.
-- **Quản lý công việc (CRUD) & Tìm kiếm trên Header**: Điều hướng 5 mục thống nhất trên Windows & Android (**`Hôm nay · Công việc · Theo dõi · Lịch · Cài đặt`**). Bấm nút kính lúp **`🔍`** trên thanh tiêu đề để tìm kiếm tức thì (hỗ trợ tiếng Việt không dấu). Từng công việc hiển thị thành thẻ bo tròn độc lập gọn gàng.
+- **Quản lý công việc (CRUD), Nút hoàn thành trực quan & Tìm kiếm trên Header**: Điều hướng 5 mục thống nhất trên Windows & Android (**`Hôm nay · Công việc · Theo dõi · Lịch · Cài đặt`**). Bấm nút kính lúp **`🔍`** trên thanh tiêu đề để tìm kiếm tức thì (hỗ trợ tiếng Việt không dấu). Từng công việc hiển thị thành thẻ bo tròn độc lập gọn gàng. Nút hoàn thành hình tròn phân biệt rõ ngay khi chưa bấm: **việc thường / đã hết chuỗi** dùng vòng liền + **`✓` mờ**; **việc lặp còn hoạt động** dùng vòng nét đứt + icon **`↻`**; khi xong chuyển vàng đặc.
 - **Kéo thả thay đổi vị trí mọi danh sách (Windows & Android)**: Hỗ trợ kéo thả mượt qua tay nắm **`⋮⋮`** bằng chuột hoặc cảm ứng (và phím mũi tên `↑`/`↓`/`←`/`→` trên Desktop) cho **Công việc** (trong từng nhóm hoặc chế độ **`Thứ tự tùy chỉnh`**), **Hôm nay**, **Lịch ghi nhớ** (*Tất cả ghi nhớ*), và **Sổ theo dõi** (cả 4 tab, hỗ trợ lưới 2 cột trên Windows). Mọi thẻ đều căn thẳng hàng cùng tay nắm **`⋮⋮`** (tự làm mờ và khóa kéo khi nhóm chỉ có 1 mục để đồng nhất giao diện); không xung đột cuộn dọc hay vuốt ngang hoàn thành/xóa trên Android; tự lưu & đồng bộ `sortOrder` qua Google Drive.
 - **Sổ theo dõi (4 chế độ tổng quát)**:
   - **Trừ dần / Số kỳ**: Theo dõi số kỳ/lượt đã dùng, còn lại và giá trị còn lại; bấm **`- 1`** có popup xác nhận kèm `Hoàn tác`.
@@ -51,8 +52,8 @@ Get-FileHash .\SauTask-v1.6.0-Android.apk -Algorithm SHA256
   - Tab **`Lịch`** hiển thị song song Lịch Dương & Lịch Âm (Lịch Âm là tùy chọn bật/tắt toàn app); trên Windows mở rộng toàn chiều ngang với ô lịch lớn.
   - Mặc định hiển thị sẵn **cả ngày lễ Dương lịch & Âm lịch Việt Nam**, tự động cập nhật nguồn lễ online (nút `Cập nhật lễ`). Không chèn công việc thường vào Lịch.
   - Tạo ghi nhớ lặp hàng ngày/tuần/tháng/năm và tự sinh công việc nhắc trước hạn.
-- **Nhắc nhở, Lịch lặp thông minh & Báo thức**: Hẹn giờ theo ngày, tuần, tháng, năm kèm âm báo, báo lại (Snooze), nhắc bù khi lỡ giờ và thông báo gốc trên Windows / Android. Công việc lặp lại hiển thị **`↻ Lần nhắc hôm nay` / `Lần nhắc tới`** (không dùng `dueDate` xa gây báo quá hạn ảo) và chỉ xuất hiện trong **`Cần chú ý`** khi đúng ngày nhắc hoặc đang báo lại; hoàn thành kỳ lặp hôm nay ghi nhận theo `completedOccurrenceDate` (có **`Hoàn tác`**).
-- **Khung nổi Mini (`Cần chú ý`) & Khởi động cùng Windows**: Khi đóng (`×`) hoặc thu nhỏ (`_`), app thu về khung nổi *"Cần chú ý"* ở góc dưới phải theo giao diện Đen–Gold / Trắng ngà–Gold với vòng kiểm ưu tiên, bộ lọc **`Tất cả` / `Hôm nay`**, tự làm mới mỗi **30 giây**, nút **`+ Thêm việc`**, chế độ thu gọn thanh tiêu đề **`42px`** (bấm `^`/`v` hoặc nhấp đúp header) và mục *Ghi nhớ & Theo dõi* trong ngày (**không hiển thị số tiền**). Trong **`Cài đặt → Ứng dụng Windows`**, có thể bật *Khởi động cùng Windows* và chọn mở dưới dạng *Khung nổi Mini*, *Khay hệ thống* hoặc *Cửa sổ đầy đủ*. Khi chọn **Thoát hoàn toàn**, hệ thống tự lưu cục bộ (và đẩy Drive nếu đang bật), hiện popup xác nhận rồi mới đóng.
+- **Nhắc nhở, Lịch lặp thông minh & Báo thức**: Hẹn giờ theo ngày, tuần, tháng, năm kèm âm báo, báo lại (Snooze), nhắc bù khi lỡ giờ và thông báo gốc trên Windows / Android. Công việc lặp lại hiển thị **`↻ Lần nhắc hôm nay` / `Lần nhắc tới`** (hoặc *Hết chuỗi* khi quá `dueDate`), chỉ xuất hiện trong **`Cần chú ý`** khi đúng ngày nhắc hoặc đang báo lại. Thống nhất logic hoàn thành việc lặp trên **giao diện chính**, **popup `Cần chú ý`** và **popup Báo thức** (chỉ tiến mốc `completedOccurrenceDate` và giữ lịch lặp, tự chuyển `Đã xong` khi không còn kỳ nhắc `≤ dueDate`, kèm hộp thoại 3 lựa chọn *Xong kỳ dd/mm · Kết thúc hẳn chuỗi · Hủy* khi tick sớm việc lặp chưa đến hạn và toast **`Hoàn tác`** trên cả Windows & Android).
+- **Khung nổi Mini (`Cần chú ý`) & Khởi động cùng Windows**: Khi đóng (`×`) hoặc thu nhỏ (`_`), app thu về khung nổi *"Cần chú ý"* ở góc dưới phải theo giao diện Đen–Gold / Trắng ngà–Gold — hiển thị gọn danh sách **Hôm nay** (việc thường quá hạn, việc thường hạn hôm nay, việc lặp đến hạn hôm nay) với vòng kiểm ưu tiên / dấu lặp, tự làm mới mỗi **30 giây**, nút **`+ Thêm việc`**, chế độ thu gọn thanh tiêu đề **`42px`** (bấm `^`/`v` hoặc nhấp đúp header) và mục *Ghi nhớ & Theo dõi* trong ngày (**không hiển thị số tiền**). Trong **`Cài đặt → Ứng dụng Windows`**, có thể bật *Khởi động cùng Windows* và chọn mở dưới dạng *Khung nổi Mini*, *Khay hệ thống* hoặc *Cửa sổ đầy đủ*. Khi chọn **Thoát hoàn toàn**, hệ thống tự lưu cục bộ (và đẩy Drive nếu đang bật), hiện popup xác nhận rồi mới đóng.
 - **Bảo mật Android**: Khóa sinh trắc học (vân tay/khuôn mặt) và tùy chọn chặn chụp màn hình (`FLAG_SECURE`), `allowBackup="false"`, gỡ `ACCESS_LOCAL_NETWORK`, token mã hóa bằng **Android Keystore**.
 - **Backup & Import Excel / CSV** *(trong **`Cài đặt → Lưu trữ`**)*: Xuất/nhập tệp `.xlsx` và `.csv` chuẩn tiếng Việt UTF-8 có dấu (tự kèm các sheet *Lịch ghi nhớ*, *Sổ theo dõi*, *Nhật ký theo dõi*, *Chi tiết dòng tiền* khi có dữ liệu).
 - **Giao diện Sáng / Tối, Âm thanh & Chuyển động tinh tế**: Hỗ trợ đổi tức thì Đen–Gold / Trắng ngà–Gold; tích hợp sẵn bộ âm thanh giao diện **Vàng kim (Luxury Soft)** mặc định (hover chuột, click, chuyển tab, công tắc, mở/ẩn tiền, kéo thả, hoàn thành, xóa, cảnh báo) và hiệu ứng chuyển động GPU nhẹ nhàng (thẻ xuất hiện tuần tự, hiệu ứng tích chọn, thanh tiến độ mượt, biểu đồ vòng, tự tôn trọng chế độ giảm chuyển động). Tự lưu nháp form công việc/ghi nhớ; mọi thao tác đều **tự lưu cục bộ sau ~0,8 giây** và **tự đồng bộ Google Drive sau ~4 giây yên lặng**.
@@ -91,6 +92,6 @@ sautask/
 ├── README.md                            # Hướng dẫn sử dụng (tệp này)
 ├── SHA256.txt                           # Mã kiểm tra toàn vẹn của sautask.exe
 ├── sautask.exe                          # Bản thực thi Portable Windows 64-bit
-├── SauTask-v1.6.0-Android.apk           # Bản cài đặt Android arm64-v8a đã ký
-└── SauTask-v1.6.0-Android-SHA256.txt    # Mã kiểm tra toàn vẹn của APK
+├── SauTask-v1.6.1-Android.apk           # Bản cài đặt Android arm64-v8a đã ký
+└── SauTask-v1.6.1-Android-SHA256.txt    # Mã kiểm tra toàn vẹn của APK
 ```
